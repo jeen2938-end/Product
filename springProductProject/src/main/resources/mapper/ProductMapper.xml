@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper 
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" 
+"https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<!-- ProductMapper.java 인터페이스와 연결 -->
+<mapper namespace="org.cloud.product.mapper.ProductMapper"> 
+
+<!-- SQL 쿼리 작성부 -->
+
+  <!-- 조회 -->
+   <select id="selectProductList" resultType="ProductDto">
+        <![CDATA[
+            SELECT * FROM product
+        ]]>
+   </select>
+   
+   <!-- 상세 조회 -->
+   <select id="selectProductDetail" resultType="ProductDto" parameterType="int">
+        <![CDATA[
+            SELECT * FROM product
+            WHERE num = #{num}
+        ]]>
+   </select>
+   
+   <!-- 등록 -->
+   	<insert  id="insertProduct" parameterType="ProductDto">
+		<![CDATA[
+	         INSERT INTO product(name, price, amount) 
+	         VALUES(#{name}, #{price}, #{amount})
+        ]]>
+	</insert>
+	
+	<!-- 수정 -->
+	<update id="updateProduct" parameterType="ProductDto">
+		<![CDATA[
+	         UPDATE product
+	         SET name = #{name}, price = #{price}, amount = #{amount}
+	         WHERE num = #{num}
+        ]]>
+	</update>
+	
+	<!-- 삭제 -->
+	<delete id="deleteProduct" parameterType="int">
+		<![CDATA[
+	        DELETE FROM product
+	        WHERE num = #{num}
+        ]]>
+	</delete>
+
+</mapper>
