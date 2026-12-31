@@ -1,0 +1,126 @@
+/* 상품 상세 화면 전체 영역 */
+.product-detail-container {
+  width: 100%;
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* 상품 상세 화면 제목 영역 */
+.product-detail-header {
+  margin-bottom: 24px;
+}
+
+/* 제목 위 작은 안내 문구 */
+.product-detail-subtitle {
+  margin: 0 0 6px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+/* 상품 상세 화면 제목 */
+.product-detail-header h2 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* 상품 정보를 감싸는 카드 */
+.product-detail-card {
+  padding: 16px 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+
+/* 상품 정보 한 줄 */
+.product-detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+/* 마지막 줄은 구분선 제거 */
+.product-detail-row:last-child {
+  border-bottom: none;
+}
+
+/* 상품 정보 항목 이름 */
+.product-detail-label {
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* 상품 정보 실제 값 */
+.product-detail-value {
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* 버튼들을 배치하는 영역 */
+.product-detail-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+/* 버튼 공통 디자인 */
+.product-detail-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+/* 수정 버튼 */
+.product-detail-button.edit {
+  background-color: #2563eb;
+  color: white;
+}
+
+.product-detail-button.edit:hover {
+  background-color: #1d4ed8;
+}
+
+/* 삭제 버튼 */
+.product-detail-button.delete {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.product-detail-button.delete:hover {
+  background-color: #fecaca;
+}
+
+/* 목록 버튼 */
+.product-detail-button.list {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.product-detail-button.list:hover {
+  background-color: #cbd5e1;
+}
+
+/* 상품 정보 로딩 문구 */
+.product-detail-loading {
+  padding: 40px 0;
+  color: #64748b;
+  text-align: center;
+}

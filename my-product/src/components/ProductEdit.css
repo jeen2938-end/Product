@@ -1,0 +1,134 @@
+/* 상품 수정 화면 전체 영역 */
+.product-edit-container {
+  width: 100%;
+  max-width: 640px;
+  margin: 40px auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* 상품 수정 화면 제목 영역 */
+.product-edit-header {
+  margin-bottom: 24px;
+}
+
+/* 제목 위 작은 영문 안내 */
+.product-edit-subtitle {
+  margin: 0 0 6px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+/* 상품 수정 제목 */
+.product-edit-header h2 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* 상품 수정 입력 카드 */
+.product-edit-card {
+  padding: 32px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+
+/* 상품 번호 표시 영역 */
+.product-edit-number {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* 상품 번호 값 */
+.product-edit-number strong {
+  color: #2563eb;
+}
+
+/* 입력 항목 하나의 영역 */
+.product-edit-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+/* 입력 항목 이름 */
+.product-edit-field label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* 상품 정보 입력창 */
+.product-edit-field input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+/* 입력창 클릭 시 테두리 강조 */
+.product-edit-field input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* 입력창 안내 문구 */
+.product-edit-field input::placeholder {
+  color: #94a3b8;
+}
+
+/* 수정 및 취소 버튼 영역 */
+.product-edit-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+/* 버튼 공통 디자인 */
+.product-edit-button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+/* 수정 완료 버튼 */
+.product-edit-button.submit {
+  background-color: #2563eb;
+  color: white;
+}
+
+.product-edit-button.submit:hover {
+  background-color: #1d4ed8;
+}
+
+/* 취소 버튼 */
+.product-edit-button.cancel {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.product-edit-button.cancel:hover {
+  background-color: #cbd5e1;
+}
